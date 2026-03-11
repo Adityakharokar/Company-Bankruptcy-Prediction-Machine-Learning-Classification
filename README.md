@@ -1,5 +1,6 @@
 Company Bankruptcy Prediction — Machine Learning Classification
-📌 Project Overview
+
+ Project Overview
 
 This project focuses on predicting whether a company will go bankrupt or remain solvent using financial ratio data. Bankruptcy prediction is an important problem in financial risk management, helping investors, banks, and regulators identify companies that may face financial distress.
 
@@ -7,7 +8,7 @@ The dataset contains 6,819 companies with 92 financial features, representing di
 
 The main objective of this project is to build and evaluate machine learning models that can identify companies at risk of bankruptcy.
 
-📊 Dataset Information
+ Dataset Information
 
 Total observations: 6,819 companies
 
@@ -33,7 +34,7 @@ The remaining ~96.77% are non-bankrupt.
 
 This imbalance makes the problem challenging because models can easily achieve high accuracy while failing to correctly detect bankrupt companies.
 
-🔎 Exploratory Data Analysis (EDA)
+ Exploratory Data Analysis (EDA)
 Target Distribution
 
 The dataset shows a strong imbalance toward non-bankrupt companies, which required careful model evaluation using metrics beyond accuracy.
@@ -54,7 +55,7 @@ This indicates strong multicollinearity, which can negatively affect models such
 
 Overall, bankruptcy appears to be influenced by multiple interacting financial factors rather than a single dominant variable.
 
-⚙️ Machine Learning Models Used
+ Machine Learning Models Used
 1️⃣ Logistic Regression (Raw Features)
 
 Accuracy: ~87.4%
